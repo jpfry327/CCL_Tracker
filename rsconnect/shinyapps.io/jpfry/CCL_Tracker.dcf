@@ -1,0 +1,12 @@
+name: CCL_Tracker
+title: CCL_Tracker
+username: jpfry
+account: jpfry
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16688505
+bundleId: 11590833
+url: https://jpfry.shinyapps.io/CCL_Tracker/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
